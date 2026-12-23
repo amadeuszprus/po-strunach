@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f6ef">
+<title>Po strunach — improwizacja na gitarze</title>
+<meta name="description" content="Krótkie lekcje improwizacji gitarowej po polsku. Zagraj ze słuchu z podkładem i sprawdź progi na gryfie.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#01" aria-label="Po strunach, pierwsza lekcja"><svg viewBox="0 0 42 46" width="38" aria-hidden="true"><path fill="#fabc3c" stroke="currentColor" stroke-width="2.4" d="M5 6Q21-2 36 7C46 14 29 43 21 43S-6 14 5 6Z"/><path stroke="currentColor" stroke-linecap="round" stroke-width="3" d="M11 19v3m5-7v11m5-16v21m5-17v13m5-10v4"/></svg>Po strunach</a>
+<nav><button data-act="list">Lekcje</button><button data-act="library">Podkłady</button><button data-act="help">Jak ćwiczyć?</button></nav>
+<button id="progress" data-act="list" aria-label="Postępy i lista lekcji"></button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="cover"><div class="poster"></div><div class="copy" id="heading"></div></div>
+<div class="deck">
+<div class="modes"><button data-act="lesson">Z przykładem</button><button data-act="back">Sam podkład</button></div>
+<div class="transport"><button class="play" data-act="play" aria-label="Odtwórz"></button>
+<span id="elapsed" class="mono">0:00</span><div class="wave"><svg id="bars" preserveAspectRatio="none" aria-hidden="true"></svg><input id="seek" type="range" min="0" max="200" value="0" step=".1" aria-label="Pozycja nagrania"></div><span class="mono" id="duration"></span>
+<button data-act="loop" id="loop" aria-label="Powtarzaj nagranie" title="Powtarzaj nagranie"></button></div>
+<button data-act="download" class="download"></button></div>
+<audio id="sound" preload="metadata"></audio>
+</section>
+<div class="bottom">
+<article id="details"></article>
+<aside><section class="lessonlist"><div class="listhead"><h2>Plan lekcji</h2><span id="counter"></span></div><div id="outline"></div></section>
+<div class="caption"><span id="helpicon"></span><div><b>Jak czytać zapis?</b><p>Litera oznacza strunę, cyfra to próg. <strong>e0</strong> to pusta, najcieńsza struna, a <strong>H3</strong> to trzeci próg drugiej struny.</p><button class="textlink" data-act="help">Więcej wskazówek ↗</button></div></div></aside>
+</div></main>
+<footer class="wrap"><b>Po strunach</b><span>Improwizacja na gitarze</span><button data-act="top">Wróć na górę ↑</button></footer>
+<dialog id="modal"><div id="dialogbody"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="lessons.js"></script><script src="waves.js"></script><script src="app.js"></script>
+</body></html>
